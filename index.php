@@ -13,6 +13,7 @@
         <li> <a href="02-Operators/Operators.php">Операторы</a> </li>
         <li> <a href="03-Arrays/Arrays.php">Массивы</a> </li>
         <li> <a href="04-Functions/Functions.php">Функции</a> </li>
+        <li> <a href="HW on Lesson-30.php">Домашка - 1</a> </li>
     </ol>
 </body>
 </html>
