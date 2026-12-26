@@ -27,7 +27,15 @@ function print_value($value)
 {
     echo $value . "<br>";
 }
+function Factorial2(int $n):int
+{
+    if ($n == 0)
+        return 1;
+    else
+        return $n * Factorial2($n - 1);
+}
 ?>
+
 
 <!DOCTYPE html>
 
@@ -42,6 +50,7 @@ function print_value($value)
 
         $a = 2.77;
         $b = 3.14156;
+        echo Factorial2(5). "<br>";
         echo print_value(add($a, $b));
         echo print_value($a);
         echo print_value($b);

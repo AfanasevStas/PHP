@@ -1,4 +1,5 @@
-<?php
+<?php
+
 use UI\Size;
 
 $rand_array = [[],[],[],[]];
